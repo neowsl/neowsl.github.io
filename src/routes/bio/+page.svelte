@@ -16,14 +16,15 @@ import Contact from "./Contact.svelte";
 <div id="hero" class="hero h-[50vh]">
     <div class="hero-overlay bg-black/70"></div>
     <div class="hero-content text-center text-neutral-content">
-        <div class="max-w-md">
+        <div class="max-w-lg">
             <a href="/">
                 <h1 id="name" class="mb-4 text-5xl md:text-6xl">
                     <MetallicText>Neal Wang</MetallicText>
                 </h1>
             </a>
-            <p class="font-bold md:text-xl">Data / ML / Full-Stack Engineer</p>
-            <p class="mb-4 md:text-xl">Schweitzer Engineering Laboratories</p>
+            <p class="mb-2 font-bold md:text-xl">Aspiring Distributed Systems & Programming Languages Engineer</p>
+            <p class="mb-2 md:text-xl">Microsoft | Amazon | SEL</p>
+            <p class="mb-4 md:text-xl">Computer Science @ University of Washington</p>
             <div class="flex justify-center gap-4">
                 <Contact href="mailto:me@nealwang.dev" tip="Email">
                     <Mail />

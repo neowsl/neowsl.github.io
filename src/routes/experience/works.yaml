@@ -1,27 +1,32 @@
-- title: Data Engineer
+- title: Data Engineer, Workforce Intelligence
   employer: Amazon (Internship)
   link: https://amazon.com
-  dates: September 2025 - December 2025
+  dates: September 2026 - December 2026
   description:
+      - Eliminated zombie task failures (~65/day → 0) in production Apache Airflow (AWS MWAA) by tracing missed heartbeats to CPU-starved workers and Fargate retirement; moved Glue waits to deferrable operators, cutting worker-hours 75% and p90 queue latency 2.2 h → 9 min
+      - Steered roadmap away from premature orchestrator migration by proving Airflow was <10% of each 4-hour SLA run
+      - Exposed race condition hitting 102/102 production runs by building a lineage graph (361 tables, 864 edges) to flag undeclared waits
+      - Reproduced silent data loss (up to 0.93% of 1B-row table) from non-atomic writes (AWS Glue, S3); prototyped Apache Iceberg tags to replace 33-min full copy
 
-- title: Data Engineer
+- title: Data Systems Engineer, Machine Operations
   employer: Schweitzer Engineering Laboratories (Internship)
   link: https://selinc.com
   dates: July 2025 - September 2025
   description:
+      - Engineered core data ingestion library to deploy across 400 machines, handling 55 million files annually with robust fault tolerance (C# .NET, Redis, Databricks, Microsoft SQL Server)
 
-- title: Machine Learning Engineer
+- title: Machine Learning Engineer, Product Quality
   employer: Schweitzer Engineering Laboratories (Internship)
   link: https://selinc.com
   dates: May 2024 - September 2025
   description:
       - Directed and mentored sub-team of 4 interns in Agile environment, overseeing code reviews and system design to ensure high scalability and maintainability across 10K+ lines of production code
-      - Reduced defect risk for 300K+ electronic devices annually with 95% AP using AI-driven quality-control image processing software (PyTorch, OpenCV, Detectron2)
+      - Reduced defect risk for 300K+ electronic devices annually with 95% recall using AI-driven quality-control image processing software (PyTorch, OpenCV, Detectron2)
       - Decreased streaming service latency by 36% with multithreaded design (FFmpeg)
       - Reduced data ingress volume by 95% via deterministic ROI extraction, transforming choppy 0.2-FPS process into smooth 30-FPS streaming
       - Owned full development lifecycle for enterprise software; delivered weekly technical milestones/demos to executive leadership (VPs)
 
-- title: Full-Stack Engineer
+- title: Full-Stack Engineer, Assembly Platform
   employer: Schweitzer Engineering Laboratories (Internship)
   link: https://selinc.com
   dates: May 2024 - September 2025
@@ -34,7 +39,7 @@
 - title: "Teaching Assistant: CSE 12x"
   employer: University of Washington, Paul G. Allen School of Computer Science & Engineering
   link: https://courses.cs.washington.edu/courses/cse14x/ta
-  dates: January 2026 - Present
+  dates: January 2026 - June 2026
   description:
       - Mentored 39 students in Java fundamentals and data structures, achieving a 4.8/5.0 student evaluation score and maintaining 86% attendance by facilitating biweekly tutorial sections and hosting 1-on-1 office hours
       - Architected interactive SvelteKit/Python tools to visualize Map, Stack, and Queue ADTs, and authored exam questions for 350+ students

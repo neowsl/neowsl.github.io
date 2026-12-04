@@ -1,13 +1,15 @@
 [Dotfiles](https://git.nealwang.dev/neo/nix-home)
 
-**OS:** GNU/Linux
+**OS:** [GNU/Linux](https://www.linux.org)
 
 **Distro:** [NixOS](https://nixos.org)
 
 **Compositor:** [niri](https://github.com/niri-wm/niri)
 
+**Desktop Shell:** [Dux](https://duxlabs.dev)
+
 **Colour Scheme**: [Catppuccin](https://github.com/catppuccin/catppuccin)
 
 **Terminal:** [Ghostty](https://ghostty.org)
 
-**Editor:** [Neovim](https://neovim.io)
+**Editor:** [Doom Emacs](https://doomemacs.org) + [Neovim](https://neovim.io)

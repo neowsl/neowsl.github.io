@@ -17,9 +17,9 @@ jobs:
 
             - name: Install Bun
               run: |
-                apk add --no-cache curl bash
-                curl -fsSL https://bun.sh/install | bash -s -- bun-v1.3.14
-                echo "$HOME/.bun/bin" >> "$GITHUB_PATH"
+                  apk add --no-cache curl bash
+                  curl -fsSL https://bun.sh/install | bash -s -- bun-v1.3.14
+                  echo "$HOME/.bun/bin" >> "$GITHUB_PATH"
 
             - name: Install dependencies
               run: bun install --frozen-lockfile
@@ -30,7 +30,7 @@ jobs:
             - name: Deploy to Pages
               uses: https://codeberg.org/git-pages/action@v2
               with:
-                site: https://nealwang.dev/
-                server: nealwang.dev
-                token: ${{ forgejo.token }}
-                source: build/
+                  site: https://nealwang.dev/
+                  server: nealwang.dev
+                  token: ${{ forgejo.token }}
+                  source: build/

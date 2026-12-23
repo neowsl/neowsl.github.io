@@ -11,7 +11,12 @@ import {
     Zap,
 } from "@lucide/svelte";
 import MetallicText from "$lib/components/MetallicText.svelte";
+import { setHeroWallpaper } from "$lib/utils/wallpaper";
 import Contact from "./Contact.svelte";
+
+$effect(() => {
+    setHeroWallpaper();
+});
 </script>
 
 <div id="hero" class="hero h-[50vh]">
@@ -111,10 +116,6 @@ import Contact from "./Contact.svelte";
 </div>
 
 <style>
-    #hero {
-        background-image: url("/images/lamppost.png");
-    }
-
     #name {
         view-transition-name: name;
     }

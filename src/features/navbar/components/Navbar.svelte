@@ -30,10 +30,6 @@ const closeMenu = () => {
             Experience
         </a>
         <span> -> </span>
-        <a class="link link-secondary link-hover" href="/publication">
-            Research
-        </a>
-        <span> -> </span>
         <a class="link link-secondary link-hover" href="/event">Events</a>
         <span> -> </span>
         <a class="link link-secondary link-hover" href="/library">Library</a>
@@ -73,7 +69,6 @@ const closeMenu = () => {
             <li><a href="/" onclick={closeMenu}>Synthwave</a></li>
             <li><a href="/bio" onclick={closeMenu}>Bio</a></li>
             <li><a href="/experience" onclick={closeMenu}>Experience</a></li>
-            <li><a href="/publication" onclick={closeMenu}>Research</a></li>
             <li><a href="/event" onclick={closeMenu}>Events</a></li>
             <li><a href="/library" onclick={closeMenu}>Library</a></li>
             <li><a href="/art" onclick={closeMenu}>Creative</a></li>

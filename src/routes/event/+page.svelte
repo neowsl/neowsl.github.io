@@ -3,10 +3,10 @@ import Banner from "$lib/components/Banner.svelte";
 import EventCard from "./EventCard.svelte";
 
 const { data } = $props();
-const { events } = data;
+const { events } = $derived(data);
 </script>
 
-<Banner title="Events" image="water_drop" />
+<Banner title="Events" />
 
 <div class="mt-12 flex p-4 sm:p-8 md:justify-center">
     <article class="prose max-w-none md:max-w-2/3 lg:prose-xl">

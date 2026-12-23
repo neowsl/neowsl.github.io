@@ -1,19 +1,22 @@
 <script lang="ts">
+import { setHeroWallpaper } from "$lib/utils/wallpaper";
 import MetallicText from "./MetallicText.svelte";
 
 interface Props {
     title: string;
-    image: string;
-    smallerText: boolean;
+    smallerText?: boolean;
 }
 
-const { title, image, smallerText }: Props = $props();
+const { title, smallerText = false }: Props = $props();
+
+$effect(() => {
+    setHeroWallpaper();
+});
 </script>
 
 <div
     id="hero"
     class="hero h-64"
-    style="--bg-url: url({`/images/${image}.png`})"
 >
     <div class="hero-overlay bg-black/70"></div>
     <div class="hero-content text-center text-neutral-content">
@@ -31,10 +34,6 @@ const { title, image, smallerText }: Props = $props();
 </div>
 
 <style>
-    #hero {
-        background-image: var(--bg-url);
-    }
-
     #name {
         view-transition-name: name;
     }

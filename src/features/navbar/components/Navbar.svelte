@@ -22,7 +22,7 @@ const closeMenu = () => {
     </a>
 
     <div
-        class="absolute left-1/2 hidden -translate-x-1/2 font-cascadia-code md:block"
+        class="absolute left-1/2 hidden -translate-x-1/2 text-center font-cascadia-code md:block"
     >
         <a class="link link-secondary link-hover" href="/bio">main</a>
         <span> :: </span>

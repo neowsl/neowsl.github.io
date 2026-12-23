@@ -1,7 +1,8 @@
 <script>
 import {
+    Bird,
     BookUser,
-    ChartNoAxesColumn,
+    Camera,
     GitBranch,
     Mail,
     Star,
@@ -42,10 +43,16 @@ import Contact from "./Contact.svelte";
                     <BookUser />
                 </Contact>
                 <Contact
-                    href="https://codeforces.com/profile/neowsl"
-                    tip="Codeforces"
+                    href="https://x.com/nealwang_sh"
+                    tip="X"
                 >
-                    <ChartNoAxesColumn />
+                    <Bird />
+                </Contact>
+                <Contact
+                    href="https://www.instagram.com/nealwang.sh"
+                    tip="Instagram"
+                >
+                    <Camera />
                 </Contact>
             </div>
         </div>

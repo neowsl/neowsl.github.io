@@ -63,7 +63,7 @@ onNavigate((navigation) => {
 
     {@render children?.()}
 {:else}
-    <div class="flex min-h-screen flex-col">
+    <div data-theme="mocha" class="flex min-h-screen flex-col bg-base-200">
         <Navbar />
 
         <div class="flex-1">

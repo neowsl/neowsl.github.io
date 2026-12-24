@@ -11,34 +11,49 @@ const toggleMenu = () => {
 const closeMenu = () => {
     menuOpen = false;
 };
+
+let scrolled = $state(false);
+
+$effect(() => {
+    const updateScroll = () => {
+        scrolled = window.scrollY > 100;
+    };
+
+    updateScroll();
+    window.addEventListener("scroll", updateScroll, { passive: true });
+
+    return () => {
+        window.removeEventListener("scroll", updateScroll);
+    };
+});
 </script>
 
 <nav
     id="navbar"
-    class="sticky top-0 z-50 flex h-16 items-center bg-base-300 px-4"
+    class={`sticky top-0 z-50 flex h-16 items-center transition-colors ${scrolled ? "bg-base-100" : "bg-base-200"} px-4`}
 >
-    <a class="font-rocket-rinder text-xl text-secondary" href="/">
+    <a class="font-rocket-rinder text-xl text-accent" href="/">
         Neal Wang
     </a>
 
     <div
         class="absolute left-1/2 hidden -translate-x-1/2 text-center font-cascadia-code md:block"
     >
-        <a class="link link-secondary link-hover" href="/bio">main</a>
+        <a class="link link-accent link-hover" href="/bio">main</a>
         <span> :: </span>
-        <a class="link link-secondary link-hover" href="/experience">
+        <a class="link link-accent link-hover" href="/experience">
             Experience
         </a>
         <span> -> </span>
-        <a class="link link-secondary link-hover" href="/event">Events</a>
+        <a class="link link-accent link-hover" href="/event">Events</a>
         <span> -> </span>
-        <a class="link link-secondary link-hover" href="/library">Library</a>
+        <a class="link link-accent link-hover" href="/library">Library</a>
         <span> -> </span>
-        <a class="link link-secondary link-hover" href="/art" target="_blank">
+        <a class="link link-accent link-hover" href="/art" target="_blank">
             Creative
         </a>
         <span> -> </span>
-        <a class="link link-secondary link-hover" href="/uses">Uses</a>
+        <a class="link link-accent link-hover" href="/uses">Uses</a>
         <span class="text-primary">()</span>
     </div>
 

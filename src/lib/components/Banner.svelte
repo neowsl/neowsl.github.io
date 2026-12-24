@@ -19,7 +19,7 @@ $effect(() => {
     class="hero h-64"
 >
     <div class="hero-overlay bg-black/70"></div>
-    <div class="hero-content text-center text-neutral-content">
+    <div class="hero-content text-center text-base-content">
         <div class="max-w-md">
             <a href="/">
                 <h1

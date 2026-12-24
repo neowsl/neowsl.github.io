@@ -2,9 +2,9 @@
 import { ExternalLink } from "@lucide/svelte";
 
 const { data } = $props();
-const { event } = data;
+const { event } = $derived(data);
 const { title, image, imageAlt, abstract, date, end, name, location, link } =
-    event;
+    $derived(event);
 
 const LOCALE_TIME_STRING_OPTIONS: Intl.DateTimeFormatOptions = {
     hour: "2-digit",

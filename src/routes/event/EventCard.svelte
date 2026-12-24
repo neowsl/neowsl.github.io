@@ -6,12 +6,12 @@ interface Props {
 }
 
 const { event }: Props = $props();
-const { id, title, image, imageAlt, abstract, date } = event;
+const { id, title, image, imageAlt, abstract, date } = $derived(event);
 </script>
 
-<a class="card bg-base-200 shadow-sm lg:card-side" href={`/event/${id}`}>
+<a class="card bg-base-100 shadow-sm lg:card-side" href={`/event/${id}`}>
     {#if image}
-        <figure class="md:h-64 md:w-[400px]">
+        <figure class="md:h-64 md:w-100">
             <img
                 class="h-full object-cover transition-transform duration-500 hover:scale-120"
                 src={image}
@@ -23,7 +23,7 @@ const { id, title, image, imageAlt, abstract, date } = event;
         <h2 class="card-title">{title}</h2>
         <p>{abstract}</p>
         <div class="card-actions">
-            <p class="font-oxanium text-violet-400">
+            <p class="font-oxanium text-accent">
                 {date.toLocaleDateString("en-CA")}
             </p>
         </div>

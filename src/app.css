@@ -3,6 +3,7 @@
 @plugin "daisyui" {
     themes: synthwave --default;
 }
+@plugin "./catppuccin.ts";
 
 @theme {
     --font-rocket-rinder: "Rocket Rinder", "sans-serif";

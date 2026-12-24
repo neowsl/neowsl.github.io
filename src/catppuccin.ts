@@ -1,0 +1,5 @@
+import { createCatppuccinPlugin } from "@catppuccin/daisyui";
+
+export default createCatppuccinPlugin("mocha", "mauve", {
+    default: false,
+});

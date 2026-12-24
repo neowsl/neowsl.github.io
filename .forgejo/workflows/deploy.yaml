@@ -1,4 +1,4 @@
-name: Deploy to Codeberg Pages
+name: Deploy to Forgejo Pages
 
 on:
     push:

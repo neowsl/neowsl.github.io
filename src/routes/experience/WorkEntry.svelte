@@ -12,7 +12,7 @@ interface Props {
 }
 
 const { work }: Props = $props();
-const { title, employer, link, dates, description } = work;
+const { title, employer, link, dates, description } = $derived(work);
 </script>
 
 <h2>{title}</h2>

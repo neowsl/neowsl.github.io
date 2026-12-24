@@ -16,12 +16,13 @@ interface Props {
 }
 
 const { article }: Props = $props();
-const { image, imageAlt, title, description, date, repo, link } = article;
+const { image, imageAlt, title, description, date, repo, link } =
+    $derived(article);
 </script>
 
-<div class="card bg-base-200 shadow-sm lg:card-side">
+<div class="card bg-base-100 shadow-sm lg:card-side">
     <a href={link} target="_blank">
-        <figure class="md:h-64 md:w-[400px] lg:h-full">
+        <figure class="md:h-64 md:w-100 lg:h-full">
             <img
                 class="h-full object-cover transition-transform duration-500 hover:scale-120"
                 src={image}
@@ -33,13 +34,13 @@ const { image, imageAlt, title, description, date, repo, link } = article;
         <h2 class="card-title">{title}</h2>
         <p>{description}</p>
         <div class="card-actions">
-            <p class="font-oxanium text-violet-400">
+            <p class="font-oxanium text-accent">
                 {date.toLocaleDateString("en-CA")}
             </p>
             <div class="flex-1"></div>
             {#if repo}
                 <a
-                    class="btn btn-outline btn-sm btn-secondary md:btn-md"
+                    class="btn btn-outline btn-sm btn-primary md:btn-md"
                     href={repo}
                     target="_blank"
                 >

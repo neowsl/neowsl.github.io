@@ -21,7 +21,7 @@ $effect(() => {
 
 <div id="hero" class="hero h-[50vh]">
     <div class="hero-overlay bg-black/70"></div>
-    <div class="hero-content text-center text-neutral-content">
+    <div class="hero-content text-center text-base-content">
         <div class="max-w-lg">
             <a href="/">
                 <h1 id="name" class="mb-4 text-5xl md:text-6xl">
@@ -64,10 +64,10 @@ $effect(() => {
     </div>
 </div>
 
-<div class="flex justify-center bg-base-200">
+<div class="flex justify-center bg-base-300">
     <div class="stats shadow">
         <div class="stat">
-            <div class="stat-figure hidden text-secondary md:block">
+            <div class="stat-figure hidden text-accent md:block">
                 <UserRoundCheck />
             </div>
             <div class="stat-title">Subscribers</div>
@@ -76,7 +76,7 @@ $effect(() => {
         </div>
 
         <div class="stat">
-            <div class="stat-figure hidden text-secondary md:block">
+            <div class="stat-figure hidden text-accent md:block">
                 <Star />
             </div>
             <div class="stat-title">Git Stars</div>
@@ -85,7 +85,7 @@ $effect(() => {
         </div>
 
         <div class="stat">
-            <div class="stat-figure hidden text-secondary md:block">
+            <div class="stat-figure hidden text-accent md:block">
                 <Zap />
             </div>
             <div class="stat-title w-20 text-xs">Neovim Config</div>
@@ -98,7 +98,7 @@ $effect(() => {
 <div class="mt-16 flex flex-col items-center">
     <div class="w-full px-4 md:w-xl md:px-0">
         <h1
-            class="mb-8 text-center font-rocket-rinder text-2xl text-violet-400"
+            class="mb-8 text-center font-rocket-rinder text-2xl text-accent"
         >
             Hello, I'm Neal! 🐬
         </h1>
